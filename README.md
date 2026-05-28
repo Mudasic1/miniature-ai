@@ -14,6 +14,18 @@ pnpm dev
 bun dev
 ```
 
+## Authentication setup
+
+Copy `.env.example` to `.env.local` and set:
+
+- `MONGODB_URI`
+- `JWT_SECRET`
+- `GOOGLE_CLIENT_ID`
+- `GOOGLE_CLIENT_SECRET`
+- `GOOGLE_REDIRECT_URI` if your Google Cloud redirect URL is not `http://localhost:3000/api/auth/google/callback`
+
+Google OAuth must be configured in Google Cloud Console with the callback URL above. Password sessions use an HTTP-only JWT cookie.
+
 Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
 You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
